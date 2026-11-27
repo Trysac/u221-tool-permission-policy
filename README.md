@@ -8,8 +8,10 @@
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-tool-permission-policy
+pip install "git+https://github.com/Trysac/u221-tool-permission-policy"
 ```
 
 ## Usage

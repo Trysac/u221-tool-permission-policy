@@ -1,6 +1,6 @@
 # trysac-tool-permission-policy
 
-[![PyPI version](https://badge.fury.io/py/trysac-tool-permission-policy.svg)](https://badge.fury.io/py/trysac-tool-permission-policy)
+[![CI](https://github.com/Trysac/u221-tool-permission-policy/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u221-tool-permission-policy/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 `tool_permission_policy` evaluates a JSON policy for agent tool calls. A policy has a default effect, rules with tool name globs, optional `when` context conditions and optional argument constraints. Missing or mistyped arguments fail closed on deny rules. Deny rules override allow and ask rules.
